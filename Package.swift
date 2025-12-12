@@ -5,15 +5,23 @@
   let package = Package(
     name: "CoreSDK",
     products: [
-      .library(name: "CoreSDK", targets: ["CoreSDKTargets"])
+      .library(
+        name: "CoreSDK",
+        targets: ["CoreSDKTargets"])
     ],
+    dependencies: [],
     targets: [
       .binaryTarget(
         name: "CoreSDK",
-        url: "https://github.com/lepsHub/PublicCoreSDK/releases/download/0.0.5-BETA.4/CoreSDK.xcframework.zip",
-        checksum: "b3895efa30992bebfef98df5f9c0b56630917396e4d45d3e1c118304d66787c4"
+        url: "https://github.com/lepsHub/PublicCoreSDK/releases/download/78.2.5/CoreSDK.xcframework.zip",
+        checksum: "91f2f1394596fa1db7be955eb020e11ea61540f0ea14ff3cb5663e416db6c82b"
       ),
-      .target(name: "CoreSDKTargets", dependencies: ["CoreSDK"], path: "Sources")
+      .target(
+        name: "CoreSDKTargets",
+        dependencies: [
+          .target(name: "CoreSDK")
+        ],
+        path: "Sources")
     ]
   )
   
