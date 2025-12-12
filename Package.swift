@@ -10,8 +10,8 @@
     targets: [
       .binaryTarget(
         name: "CoreSDK",
-        url: "https://github.com/lepsHub/PublicCoreSDK/releases/download/0.0.5-BETA.4/CoreSDK.xcframework.zip",
-        checksum: "b3895efa30992bebfef98df5f9c0b56630917396e4d45d3e1c118304d66787c4"
+        url: "https://github.com/lepsHub/PublicCoreSDK/releases/download/78.2.2-RC.2/CoreSDK.xcframework.zip",
+        checksum: ""
       ),
       .target(name: "CoreSDKTargets", dependencies: ["CoreSDK"], path: "Sources")
     ]
